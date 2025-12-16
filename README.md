@@ -1,2 +1,2 @@
 # GPBL
-project about chatter and no chatter data using model to solve our problem
+Chattering and No Chattering Classification on  Manufacture Machine
